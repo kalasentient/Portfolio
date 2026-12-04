@@ -85,7 +85,7 @@ const images = {
   routingTest: {
     src: '/projects/john-lewis/jl-prototype.webp',
     alt: 'Working chatbot prototype: a flow of conversation blocks on the left, and a test chat on the right where the customer picks a recent order from a carousel of order cards.',
-    caption: 'Our first version testing if “routing to a team” was working and useful',
+    caption: 'Once we had verified a customer’s ID, displaying their recent orders within the WhatsApp carousel framework sped up processing times.',
   },
   processMap: {
     src: '/projects/john-lewis/jl-image2.webp',
@@ -95,7 +95,7 @@ const images = {
   trainingPrototyping: {
     src: '/projects/john-lewis/jl-image3.webp',
     alt: "Bot training setup: a spreadsheet of example customer phrases for a 'report damaged item' intent, next to a prototype conversation flow with an AI-generated response step.",
-    caption: 'Image detailing processes for training and prototyping the AI Bot',
+    caption: 'Our first version testing if “routing to a team” was working and useful',
   },
   accuracyFramework: {
     src: '/projects/john-lewis/jl-image4.webp',
