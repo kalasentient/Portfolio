@@ -272,7 +272,7 @@ export default function Home() {
               A recent thought: how does your product fit in or around the evolving context of the user&apos;s attention? These users maybe customers or teams working within your company.
             </p>
             <p className="text-lead text-body">
-              Working with startups and FTSE 100 corporations I enjoy solving systemic challenges. For example re designing payment systems or the way delivery tracking works by understanding and helping to shape how structures work as well as how users interact with them.
+              I&apos;ve been lucky enough to work with startups and FTSE 100 corporations, and I enjoy challenges that span both internal systems and customer-facing experiences. For example re designing payment systems or the way delivery tracking works by understanding and helping to shape how structures work as well as how users interact with them.
             </p>
             <p className="text-lead text-body">
               I enjoy making products in the moving spaces between ideas, product experiences and just other people 🤓 Based in London, UK and working globally.
