@@ -83,8 +83,8 @@ const principleFive: Principle = {
 
 const images = {
   routingTest: {
-    src: '/projects/john-lewis/jl-image1.webp',
-    alt: "Conversation flow for an online order: the bot's greeting and questions, example customer replies, and a decision point that routes the chat to troubleshooting or customer service.",
+    src: '/projects/john-lewis/jl-prototype.webp',
+    alt: 'Working chatbot prototype: a flow of conversation blocks on the left, and a test chat on the right where the customer picks a recent order from a carousel of order cards.',
     caption: 'Our first version testing if “routing to a team” was working and useful',
   },
   processMap: {
